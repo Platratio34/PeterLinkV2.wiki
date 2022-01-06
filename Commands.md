@@ -8,7 +8,7 @@ The command filed has a numerical value indicating what type of message it is.
 |100|[RSV]|Reserved for Future use|
 |101|`GET`|Gets a value from the remote|
 |102-199|`GET-C`*|Custom GET|
-|200|[`RSV`]|Reserved for Future use|
+|200|[RSV]|Reserved for Future use|
 |201|`GET-R`|Return from GET|
 |202-299|`GET-C-R`*|Return on GET-C**|
 |300-1000|[RSV]|Reserved for Future use|
