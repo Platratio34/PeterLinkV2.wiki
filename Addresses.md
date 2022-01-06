@@ -13,4 +13,4 @@ Such functions include getting and setting the address of the PL2 client
 To access a device on another network, it must be in the range 101-199.
 The address from inside an inner network or on the outer network is comrpised of the destination router address, point the detination device address minus 100.
 
-ei: target router 24, target device 103. 
+ei: if the target router's address is `24`, and the target device's address is `103`, then the destination address in the message would be `21.03`.
