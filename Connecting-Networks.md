@@ -1,0 +1,13 @@
+Multiple networks can be connected through a router into a 2 level system.
+Only one router may connect upwards from any given network, and there can be no more than 99 routers connected on a network.
+From inside a router, to access a device on a connected network you send a message to the destination network number, between 1 and 99, with the target device in the first two digits of the decimal portion of the address.
+Only the addresses 101-199 are accessible in a connected network, as sub-addresses 1-99.
+
+As a message moves up a layer, 100 is subtracted from the origin witch is then divided by 100, then the router address is added.
+(o<sub>p</sub>-100/100)+a<sub>r</sub>
+
+As a message moves down a layer, the router address is subtracted from the message address, witch is then multiplied by 100 and 100 is added.
+((a<sub>p</sub>-a<sub>r</sub>)*100)+100
+
+To set the external address of a router from inside the network, send the message: `adr=100, cmd=SET, V0=new_address`.
+To get the external address of a router, send the message: `adr=100, cmd=GET`, then in the reply `V0` is the external address.
