@@ -14,7 +14,7 @@ The command filed has a numerical value indicating what type of message it is.
 |300-1000|[RSV]|Reserved for Future use|
 |1001-9999|CSTM***|Custom commands|
 
-\* The C may be replaced with the last 2 digits if the code (ie. code 124 could be GET-24)
+\* The C may be replaced with the last 2 digits if the code (ie. code `124` could be `GET-24`)
 
 \*\* GET-C-R code should be 100 more than the GET-C code that it is a response to
 
