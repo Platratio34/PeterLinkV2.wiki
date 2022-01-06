@@ -9,5 +9,5 @@ As a message moves up a layer, 100 is subtracted from the origin witch is then d
 As a message moves down a layer, the router address is subtracted from the message address, witch is then multiplied by 100 and 100 is added.
 ((a<sub>p</sub>-a<sub>r</sub>)*100)+100
 
-To set the external address of a router from inside the network, send the message: `adr=100, cmd=SET, V0=new_address`.
-To get the external address of a router, send the message: `adr=100, cmd=GET`, then in the reply `V0` is the external address.
+To set the external address of a router from inside the network, send a `SET` message to address `100`, with `V0` being the new address.
+To get the external address of a router, send a `GET` message to address `100`, then in the reply `V0` is the external address.
