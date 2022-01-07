@@ -12,7 +12,7 @@ In addition, 1000 is subtracted from the address.
 
 
 As a message moves down a layer, the router address is subtracted from the message address, witch is then multiplied by 1000.
-((a<sub>p</sub>-a<sub>r</sub>)*1000)
+(a<sub>p</sub>-a<sub>r</sub>)*1000
 In addition, 1000 is added to the origin
 
 # Routers
