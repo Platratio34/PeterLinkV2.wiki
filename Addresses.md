@@ -10,6 +10,6 @@ Such functions include getting and setting the address of the PL2 client.
 
 # Networked addresses
 
-To access a device on a connected network, you send a message to the 100 times the destination router, plus the destination device's address.
+To access a device on a connected network, you send a message to the 1000 times the destination router, plus the destination device's address.
 
 ei: if the target router's address is `24`, and the target device's address is `103`, then the destination address in the message would be `24103`.
